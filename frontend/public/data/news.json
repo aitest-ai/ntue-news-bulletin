@@ -1,6 +1,6 @@
 {
   "schema_version": 8,
-  "updated_at": "2026-12-02T19:24:42.609573+08:00",
+  "updated_at": "2026-12-03T01:54:38.572716+08:00",
   "keywords": [
     "國立臺北教育大學",
     "國北教大",
@@ -10,32 +10,45 @@
   ],
   "items": [
     {
+      "title": "我們是國立臺北教育大學文創系學生，目前正在進行以臺北市立美術館「坂本龍一｜觀音．聽時」為研究對象，希望了解觀眾在聲音、影像與空間裝置中的參觀體驗與感受，以及對展示設計的看法",
+      "snippet": "坂本龍一 大家好！我們是國立臺北教育大學文創系學生，目前正在進行以臺北市立美術館「坂本龍一｜觀音．聽時」為研究對象，希望了解觀眾在聲音、影像與空間裝置中的參觀體驗與感受，以及對展示設計的看法。 以下為問卷連結，請求大家協助謝謝！ forms.gle/TN9w2… 翻譯 docs.google.com 聽見與看見之間：「坂本龍一｜觀音．聽時」觀眾體驗調查 1",
+      "url": "https://www.threads.com/@hsueh._.0707/post/DgchP0UEz7X",
+      "source": "Threads",
+      "publisher": "hsueh._.0707",
+      "publish_time": "2026-12-02T20:08:34+08:00",
+      "date_verified": true,
+      "date_source": "threads_datetime",
+      "discovered_at": "2026-12-03T01:57:07.332051+08:00",
+      "keyword": "國北教大",
+      "task": "threads",
+      "discovery": "threads_default",
+      "title_generated_from_body": true
+    },
+    {
+      "title": "人權故事車開進國北教大 陳欽生談受難歷程與民主",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PcDJwcGFYYjAyNmhGNDlxRU93dmVoamtYRVBRaEF3SU9ERjlfeDlneVZrTUd1UmVJZlZtMENRYlpwRkt2Z05UbHVfRWVCMENwQXRqZTNOaHVaX2F3SUd6MVJhbkpKaVNCOTFNYjh3?oc=5",
+      "source": "國立教育廣播電台",
+      "publisher": "國立教育廣播電台",
+      "publish_time": "2026-12-02T19:25:06+08:00",
+      "discovered_at": "2026-12-03T01:54:18.716079+08:00",
+      "keyword": "國北教大",
+      "task": "google_news",
+      "discovery": "google_news",
+      "google_news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PcDJwcGFYYjAyNmhGNDlxRU93dmVoamtYRVBRaEF3SU9ERjlfeDlneVZrTUd1UmVJZlZtMENRYlpwRkt2Z05UbHVfRWVCMENwQXRqZTNOaHVaX2F3SUd6MVJhbkpKaVNCOTFNYjh3?oc=5",
+      "url_source": "google_news_index"
+    },
+    {
       "title": "人權故事車開進國北教大 陳欽生談受難歷程與民主",
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdHNfaG8wQjdfcGF0UTZQWXp0d3FXZEZfOHBBVVdjYzMteUt6ODctRWVVekVsUzVxa0JUcmdEQXlZX2FaTjVxbGhWc3ZSZDJhc21BbEFHdGd2QUMyNXZmMEU5LThvMHhPQWtqekZmVXNZcFJRN3NLdHNUTFNoeFRzS0hrZG5OcWEwYlJIX2JFekRnd0ppYTZKcWZ3dFNmVm5CZWFRc0pUb2Nsb3VydHZILTlyOEdWLVVhOTZ5UGlzb0I3QTlmQld5NEFZXzdmOExBdUR1Z0pkN240M3MzcUdNTlhPVkVZRlBPU19LOEJieW0tLUh0Yjh4MW5zUjNqRU1zR21vcE96eGVNa3ZlOGZLMFhMUDU1TGV0UE5LVEtfVFNFMzd6ZlcwdEVkRG1KOXlsQTFlTDl0Wk9tSkxmclNZUEE1ODNzWmdsWjBldElMODFfWXM0WXBTX2E1Vkg?oc=5",
       "source": "Yahoo新聞",
       "publisher": "Yahoo新聞",
       "publish_time": "2026-12-02T16:50:06+08:00",
-      "discovered_at": "2026-12-02T19:24:31.442346+08:00",
+      "discovered_at": "2026-12-03T01:54:18.716077+08:00",
       "keyword": "國北教大",
       "task": "google_news",
       "discovery": "google_news",
       "google_news_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdHNfaG8wQjdfcGF0UTZQWXp0d3FXZEZfOHBBVVdjYzMteUt6ODctRWVVekVsUzVxa0JUcmdEQXlZX2FaTjVxbGhWc3ZSZDJhc21BbEFHdGd2QUMyNXZmMEU5LThvMHhPQWtqekZmVXNZcFJRN3NLdHNUTFNoeFRzS0hrZG5OcWEwYlJIX2JFekRnd0ppYTZKcWZ3dFNmVm5CZWFRc0pUb2Nsb3VydHZILTlyOEdWLVVhOTZ5UGlzb0I3QTlmQld5NEFZXzdmOExBdUR1Z0pkN240M3MzcUdNTlhPVkVZRlBPU19LOEJieW0tLUh0Yjh4MW5zUjNqRU1zR21vcE96eGVNa3ZlOGZLMFhMUDU1TGV0UE5LVEtfVFNFMzd6ZlcwdEVkRG1KOXlsQTFlTDl0Wk9tSkxmclNZUEE1ODNzWmdsWjBldElMODFfWXM0WXBTX2E1Vkg?oc=5",
       "url_source": "google_news_index"
-    },
-    {
-      "title": "📣購票請至首頁連結： 例行賽單場線上購票於 FamiTicket 販售 購票期限：當日比賽前一日 23:59 止 📣現場購票 僅收現金及線上刷卡💰可選區域，但不可指定座位，實際…",
-      "snippet": "最可愛的跨界組合又要合體了！🧡 味全龍超萌吉祥物芮美再次來到球場，準備和兔之助一起玩耍、一起熱鬧應援！ 兩隻可愛擔當再次同框，光是想像就已經萌度爆表🥹 這次又會在主場蹦出什麼可愛火花呢？ 12/6（日）一起來捕捉牠們的限定互動吧！ 📣購票請至首頁連結： 例行賽單場線上購票於 FamiTicket 販售 購票期限：當日比賽前一日 23:59 止 📣現場購票 僅收現金及線上刷卡💰可選區域，但不可指定座位，實際售票情況依現場公告為主 📣臺北城市守護者：醫事人員/警察/消防員/教師／清潔隊員 （以上職業出示證件可免費兌換一張 4F自在席乙張，每日限量50名額） 📣本週限定購票優惠 自在席 7 折：學府/龍門／大學里里民、臺大(含校友)/臺師大/臺科大/國北教大 臺北市民優惠：7折 4F自在席 8折 望樓席/望樓祭典席 📍主場地點 臺大綜合體育館（臺北市大安區學府里羅斯福路四段1號） #臺北伊斯特 #EASTPOWER #TPVL",
-      "url": "https://www.threads.com/@eastpower2021/post/DgcFmagEm4O",
-      "source": "Threads",
-      "publisher": "eastpower2021",
-      "publish_time": "2026-12-02T16:06:59+08:00",
-      "date_verified": true,
-      "date_source": "threads_datetime",
-      "discovered_at": "2026-12-02T19:26:47.016817+08:00",
-      "keyword": "國北教大",
-      "task": "threads",
-      "discovery": "threads_default",
-      "title_generated_from_body": true
     },
     {
       "title": "📣購票請至首頁連結： 例行賽單場線上購票於 FamiTicket 販售 購票期限：當日比賽前一日 23:59 止 📣現場購票 僅收現金及線上刷卡💰可選區域，但不可指定座位，實際…",
@@ -46,7 +59,37 @@
       "publish_time": "2026-12-02T15:04:05+08:00",
       "date_verified": true,
       "date_source": "threads_datetime",
-      "discovered_at": "2026-12-02T19:26:44.683016+08:00",
+      "discovered_at": "2026-12-03T01:56:54.714415+08:00",
+      "keyword": "國北教大",
+      "task": "threads",
+      "discovery": "threads_default",
+      "title_generated_from_body": true
+    },
+    {
+      "title": "📌 臺灣史學者、國立臺北教育大學臺灣文化研究所名譽教授李筱峰： • 核心看法：李筱峰早在2001年專欄撰文及2004年節目談話中便提出，若中國武力犯台，首要攻佔的並非澎湖或金馬…",
+      "snippet": "📌 臺灣史學者、國立臺北教育大學臺灣文化研究所名譽教授李筱峰： • 核心看法：李筱峰早在2001年專欄撰文及2004年節目談話中便提出，若中國武力犯台，首要攻佔的並非澎湖或金馬，而是「立法院」。他認為，只要立法院充斥呼應北京「一個中國」或反對國防軍備的聲音，北京甚至不需出兵，台灣便可能從內部瓦解或投降。 • 保密與防線警示：他在2004年節目中曾提及軍情機密外洩風險，認為立法院是國家防線與資訊安全的關鍵所在，呼籲選民投票時慎選立委。2024年5月29日，他也再度撰文指出，台灣國家的最前線在立法院。 翻譯 coach_crystal 我們必須承認，我們對於中共的認識可能幾近無知。 2026 台灣選舉前夕，李一諾訪談了許成鋼、林培瑞、秦暉、吳國光四位最懂中國體制的學者，他們對台灣說的幾句大實話，每一句都值得反覆咀嚼： 1️⃣ 許成鋼：對中共來說，台灣只要有民主就是最大的威脅。朝野別再把力氣全花在黨派內耗，看清滲透與武統威脅是台灣的生死問題。 2️⃣ 林培瑞：狼已經到了門前，別幻想中共會變好；但台灣人也別妄自菲薄，我們溫暖互信的社會風氣比哪裡都好，要理直氣壯展現出來。 3️⃣ 秦暉：「道理簡單到無需討論，現實嚴峻到幾乎無解。」如果台灣只想維持現狀，卻既不防備最壞打算、也不再關心對岸民主化，最後只會兩頭落空。 4️⃣ 吳國光： • 別羨慕威權的高樓高鐵，那是犧牲無數普通人換來的。 • 認同中華文化，不等於要認同政治上的中共。 • 幫中共統戰的人，一旦台灣被拿下，你們永遠是第一個被清算的（歷史從沒例外）。 我們習以為常的日常，其實是無數人羨慕的遠方。 保持清醒，守住這座島嶼的民主。 youtube.com/watch… 翻譯 youtube.com 「你們的民主，讓我们羨慕」：四位學者在台灣選舉前說的三句話｜一諾對談許成鋼、林培瑞、秦暉、吳國光",
+      "url": "https://www.threads.com/@sni.chen/post/DgaHGVsmGEv",
+      "source": "Threads",
+      "publisher": "sni.chen",
+      "publish_time": "2026-12-01T21:41:36+08:00",
+      "date_verified": true,
+      "date_source": "threads_datetime",
+      "discovered_at": "2026-12-03T01:56:52.997781+08:00",
+      "keyword": "國北教大",
+      "task": "threads",
+      "discovery": "threads_default",
+      "title_generated_from_body": true
+    },
+    {
+      "title": "sni.chen 📌 臺灣史學者、國立臺北教育大學臺灣文化研究所名譽教授李筱峰： • 核心看法：李筱峰早在2001年專欄撰文及2004年節目談話中便提出，若中國武力犯台，首要攻…",
+      "snippet": "sni.chen 📌 臺灣史學者、國立臺北教育大學臺灣文化研究所名譽教授李筱峰： • 核心看法：李筱峰早在2001年專欄撰文及2004年節目談話中便提出，若中國武力犯台，首要攻佔的並非澎湖或金馬，而是「立法院」。他認為，只要立法院充斥呼應北京「一個中國」或反對國防軍備的聲音，北京甚至不需出兵，台灣便可能從內部瓦解或投降。 • 保密與防線警示：他在2004年節目中曾提及軍情機密外洩風險，認為立法院是國家防線與資訊安全的關鍵所在，呼籲選民投票時慎選立委。2024年5月29日，他也再度撰文指出，台灣國家的最前線在立法院。 翻譯 coach_crystal 我們必須承認，我們對於中共的認識可能幾近無知。 2026 台灣選舉前夕，李一諾訪談了許成鋼、林培瑞、秦暉、吳國光四位最懂中國體制的學者，他們對台灣說的幾句大實話，每一句都值得反覆咀嚼： 1️⃣ 許成鋼：對中共來說，台灣只要有民主就是最大的威脅。朝野別再把力氣全花在黨派內耗，看清滲透與武統威脅是台灣的生死問題。 2️⃣ 林培瑞：狼已經到了門前，別幻想中共會變好；但台灣人也別妄自菲薄，我們溫暖互信的社會風氣比哪裡都好，要理直氣壯展現出來。 3️⃣ 秦暉：「道理簡單到無需討論，現實嚴峻到幾乎無解。」如果台灣只想維持現狀，卻既不防備最壞打算、也不再關心對岸民主化，最後只會兩頭落空。 4️⃣ 吳國光： • 別羨慕威權的高樓高鐵，那是犧牲無數普通人換來的。 • 認同中華文化，不等於要認同政治上的中共。 • 幫中共統戰的人，一旦台灣被拿下，你們永遠是第一個被清算的（歷史從沒例外）。 我們習以為常的日常，其實是無數人羨慕的遠方。 保持清醒，守住這座島嶼的民主。 youtube.com/watch… 翻譯 youtube.com 「你們的民主，讓我们羨慕」：四位學者在台灣選舉前說的三句話｜一諾對談許成鋼、林培瑞、秦暉、吳國光",
+      "url": "https://www.threads.com/@coach_crystal/post/DgY33JuE3qc",
+      "source": "Threads",
+      "publisher": "coach_crystal",
+      "publish_time": "2026-12-01T21:41:36+08:00",
+      "date_verified": true,
+      "date_source": "threads_datetime",
+      "discovered_at": "2026-12-03T01:56:53.554349+08:00",
       "keyword": "國北教大",
       "task": "threads",
       "discovery": "threads_default",
@@ -58,7 +101,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-12-01T18:32:43+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590142+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637332+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news",
@@ -71,7 +114,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-12-01T18:15:21+08:00",
-      "discovered_at": "2026-12-02T19:24:37.157267+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514181+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news",
@@ -127,7 +170,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-12-01T00:22:43+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589731+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636909+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news",
@@ -150,12 +193,27 @@
       "title_generated_from_body": true
     },
     {
+      "title": "校內展倒數 ꒰ ♡ ꒱ 快來找我們玩遊戲🎮☆ 追蹤𝗜𝗚 + 簡單填寫15個小問題 獲得 - 偵探小圓貼紙 五種表情貼隨你選★ ₊ ⊹❀ 校內展 𝟮𝟬𝟮𝟲-𝟭𝟮-𝟬𝟭 ༘❀⋆ ₊…",
+      "snippet": "校內展倒數 ꒰ ♡ ꒱ 快來找我們玩遊戲🎮☆ 追蹤𝗜𝗚 + 簡單填寫15個小問題 獲得 - 偵探小圓貼紙 五種表情貼隨你選★ ₊ ⊹❀ 校內展 𝟮𝟬𝟮𝟲-𝟭𝟮-𝟬𝟭 ༘❀⋆ ₊ ⊹❀ 𝟵:𝟬𝟬 - 𝟭𝟱:𝟯𝟬 ༘❀⋆ ₊ ⊹❀ 篤行樓 𝟭𝗙 ༘❀⋆ 國北教大數位系｜𝟭𝟭𝟲級畢業專題展 #遊戲 #遊戲開發 #game #劇怨 #lament",
+      "url": "https://www.threads.com/@lament._.d/post/DgXiOCQgQhC",
+      "source": "Threads",
+      "publisher": "lament._.d",
+      "publish_time": "2026-11-30T21:40:51+08:00",
+      "date_verified": true,
+      "date_source": "threads_datetime",
+      "discovered_at": "2026-12-03T01:57:07.889359+08:00",
+      "keyword": "國北教大",
+      "task": "threads",
+      "discovery": "threads_default",
+      "title_generated_from_body": true
+    },
+    {
       "title": "⁡｡✧｡･ﾟ 比賽也告一段落了( ᴗ̀ ̫ᴗ́ )這幾天就讓我們來回顧這次的大專盃預賽吧.ᐟ.ᐟ 𖤐實踐大學 19：0 國北教大𖤐 火燙手感全場狂敲 12 支安打、選到 6 次四壞保送並發動 10 次盜壘，各局皆有攻勢且第 2、4 局各灌進 6 分與 9 分，加上投手群聯手賞出7K，最終以 19：0 扣",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XbklIeGM3aG9BVkFnV0ZYSVFjYUlnZURGbkgtN2QwQkVhNThVaGFiZ1BXenR3YXU3YkFNSFl3dGlwaDR0VEplMndXcVBBVFdrYnc?oc=5",
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-30T21:35:56+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214706+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467356+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news",
@@ -196,7 +254,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-30T18:48:29+08:00",
-      "discovered_at": "2026-12-02T19:24:37.157161+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514130+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news",
@@ -204,12 +262,27 @@
       "url_source": "google_news_index"
     },
     {
+      "title": "𖦹IN FLUX 流動中．持續變化𖦹—期末校內展 日期↠ 時間↠9:00-15:30 地點↠國北教大篤行樓1樓 #INFLUX流動中持續變化 #NTUEDTD#數位116級 #…",
+      "snippet": "惡宿 《惡宿》是款2D心理恐怖烹飪冒險遊戲。聽聞山羊高中有能實現任何心願的都市傳說，但代價是需完成某種秘密的儀式…？！事情好像漸漸的不受控制了……咩。 𖦹IN FLUX 流動中．持續變化𖦹—期末校內展 日期↠ 時間↠9:00-15:30 地點↠國北教大篤行樓1樓 #INFLUX流動中持續變化 #NTUEDTD#數位116級 #國立臺北教育大學數位科技設計學系 #期末校內展",
+      "url": "https://www.threads.com/@ntuedtd116/post/DgXLOIPHwwH",
+      "source": "Threads",
+      "publisher": "ntuedtd116",
+      "publish_time": "2026-11-30T18:19:53+08:00",
+      "date_verified": true,
+      "date_source": "threads_datetime",
+      "discovered_at": "2026-12-03T01:57:05.619329+08:00",
+      "keyword": "NTUE",
+      "task": "threads",
+      "discovery": "threads_default",
+      "title_generated_from_body": true
+    },
+    {
       "title": "轉知國立臺北教育大學文教法律研究所原住民文教法律數位學習碩士在職專班訂於115年12月14日辦理線上招生說明會，歡迎踴躍參加~-活動快訊",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNE9hZlozbVVPY0swaktCWV85SF9QSVBrQ19ZMzhrdWV1VElqb0w0bk1oWmZENmxJT0M1cTVGaktlX1U5dkNZQlhzaTNfR0tGR3J0ZTdVdXgyNFFEbkhuUW9ONWJaM1ZvVWNGRXM1eS1oZnEwTDVNSjVZazJjcjB2aTFOVTJQT21GVEZR?oc=5",
       "source": "彰化縣政府",
       "publisher": "彰化縣政府",
       "publish_time": "2026-11-30T16:46:06+08:00",
-      "discovered_at": "2026-12-02T19:24:31.103808+08:00",
+      "discovered_at": "2026-12-03T01:54:18.355843+08:00",
       "keyword": "國立臺北教育大學",
       "task": "google_news",
       "discovery": "google_news",
@@ -235,7 +308,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-30T16:00:30+08:00",
-      "discovered_at": "2026-12-02T19:24:37.157212+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514155+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news",
@@ -261,7 +334,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-30T13:25:30+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589997+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637172+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news",
@@ -304,7 +377,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-30T12:00:14+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589755+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636932+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news",
@@ -362,12 +435,10 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-29T21:53:22+08:00",
-      "discovered_at": "2026-12-01T11:18:34.967889+08:00",
+      "discovered_at": "2026-12-03T01:54:25.974357+08:00",
       "keyword": "北教大",
       "task": "instagram",
-      "discovery": "google_news",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zblpMQWxLYzNXSktTZjFYV2J1MDZ6UDVnN3g5QnJldUd4aGM0WFRqcUVVSmNfWTd2NkhlQjZZWTdHSTMyT2pPNU4tZjM3d0xGY2J0c0tn?oc=5",
-      "url_source": "google_news_index"
+      "discovery": "google_news"
     },
     {
       "title": "會寫這篇文的原因有兩個，首先是想告訴我的朋友們我上榜ㄌ😭再來是來還願，因為當初有許願如果推甄就上了，我就要來分享備審資料的準備方式回饋給未來想準備諮商所推甄的人們🥹 我這次總共…",
@@ -378,7 +449,7 @@
       "publish_time": "2026-11-29T21:16:32+08:00",
       "date_verified": true,
       "date_source": "threads_datetime",
-      "discovered_at": "2026-12-02T19:26:48.830777+08:00",
+      "discovered_at": "2026-12-03T01:56:59.863079+08:00",
       "keyword": "國北教大",
       "task": "threads",
       "discovery": "threads_default",
@@ -390,7 +461,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-29T16:03:10+08:00",
-      "discovered_at": "2026-12-02T19:24:37.157193+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514143+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -401,7 +472,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-29T16:02:45+08:00",
-      "discovered_at": "2026-12-02T19:24:37.156829+08:00",
+      "discovered_at": "2026-12-03T01:54:26.513984+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -451,7 +522,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-29T00:55:21+08:00",
-      "discovered_at": "2026-12-02T19:24:36.607318+08:00",
+      "discovered_at": "2026-12-03T01:54:25.974465+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -462,7 +533,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-28T22:35:43+08:00",
-      "discovered_at": "2026-12-02T19:24:36.213995+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466679+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -473,7 +544,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-28T20:44:17+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214562+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467196+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -484,7 +555,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-28T18:10:17+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590547+08:00",
+      "discovered_at": "2026-12-03T01:54:25.974437+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -495,7 +566,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-28T17:28:37+08:00",
-      "discovered_at": "2026-12-02T19:24:37.156908+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514037+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -517,7 +588,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-28T17:26:55+08:00",
-      "discovered_at": "2026-12-02T19:24:37.156817+08:00",
+      "discovered_at": "2026-12-03T01:54:26.513971+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -599,7 +670,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-27T16:00:38+08:00",
-      "discovered_at": "2026-12-02T19:24:37.157231+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514168+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -610,7 +681,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-27T16:00:32+08:00",
-      "discovered_at": "2026-12-02T19:24:37.157089+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514112+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -621,7 +692,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-27T16:00:22+08:00",
-      "discovered_at": "2026-12-02T19:24:37.156984+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514088+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -632,7 +703,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-27T11:00:09+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589776+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636954+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -643,7 +714,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-27T10:52:02+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214400+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467058+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -717,7 +788,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-27T09:39:28+08:00",
-      "discovered_at": "2026-12-02T19:24:36.607110+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467051+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -743,7 +814,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-27T00:06:38+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214107+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466777+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -834,7 +905,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-26T18:55:44+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214445+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467102+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -845,7 +916,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-26T18:16:21+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214314+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466974+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -882,7 +953,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-26T15:59:41+08:00",
-      "discovered_at": "2026-12-02T19:24:37.156803+08:00",
+      "discovered_at": "2026-12-03T01:54:26.513955+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -893,7 +964,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-26T15:58:39+08:00",
-      "discovered_at": "2026-12-02T19:24:37.156970+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514074+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -915,7 +986,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-26T14:11:52+08:00",
-      "discovered_at": "2026-12-02T19:24:36.213950+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466634+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -937,7 +1008,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-26T12:51:38+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214200+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466875+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -974,7 +1045,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-26T10:31:11+08:00",
-      "discovered_at": "2026-12-02T19:24:36.213966+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466650+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1041,7 +1112,7 @@
       "source": "SSU大專學生運動網",
       "publisher": "SSU大專學生運動網",
       "publish_time": "2026-11-26T00:10:51+08:00",
-      "discovered_at": "2026-12-02T19:24:31.442348+08:00",
+      "discovered_at": "2026-12-03T01:54:18.716074+08:00",
       "keyword": "國北教大",
       "task": "google_news",
       "discovery": "google_news"
@@ -1082,7 +1153,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-25T23:18:05+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214517+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467151+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1093,7 +1164,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-25T22:39:50+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214273+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466936+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1115,7 +1186,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-25T21:26:25+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214158+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466828+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1152,7 +1223,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-25T17:52:30+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589744+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636921+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -1174,7 +1245,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-25T11:02:25+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589888+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637067+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -1196,7 +1267,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-25T09:15:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589764+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636942+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -1252,7 +1323,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-25T00:06:44+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214041+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466723+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1263,7 +1334,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-24T23:28:21+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214067+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466736+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1330,7 +1401,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-24T18:58:51+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214077+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466746+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1382,7 +1453,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-24T13:09:22+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214126+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466797+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1393,7 +1464,7 @@
       "source": "Dcard",
       "publisher": "Dcard",
       "publish_time": "2026-11-24T12:48:43+08:00",
-      "discovered_at": "2026-12-02T19:24:32.355251+08:00",
+      "discovered_at": "2026-12-03T01:54:19.926789+08:00",
       "keyword": "國北教大",
       "task": "dcard",
       "discovery": "google_news"
@@ -1505,7 +1576,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-23T18:35:02+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214719+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467370+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1516,7 +1587,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-23T18:30:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.213909+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466593+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1542,7 +1613,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-23T18:04:21+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589798+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636975+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1605,7 +1676,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-23T14:23:11+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214139+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466809+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1646,7 +1717,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-23T08:12:01+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214261+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466924+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1657,7 +1728,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-23T07:38:12+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214288+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466948+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1683,7 +1754,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-22T22:34:10+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214183+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466853+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1694,7 +1765,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-22T20:24:50+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214228+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466903+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1705,7 +1776,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-22T20:06:19+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214666+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467318+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1738,7 +1809,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-22T18:10:14+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214096+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466765+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -1920,7 +1991,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-20T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590204+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637395+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -2091,7 +2162,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-19T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589809+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636987+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2102,7 +2173,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-19T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590409+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637524+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -2113,7 +2184,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-19T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214764+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467417+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2124,7 +2195,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-19T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:37.156921+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514052+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2181,7 +2252,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-18T21:39:28+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590212+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637403+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -2244,8 +2315,19 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-18T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589712+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636895+08:00",
       "keyword": "國立臺北教育大學",
+      "task": "instagram",
+      "discovery": "google_news"
+    },
+    {
+      "title": "115大專盃預賽倒數4天！ 今天又是小朱來倒數💃～ 台北海大 公開二級C組 即將在11/22（日）迎來第一場對戰 未來賽程： 11/22（日）8:30 台北海大 vs.南應科大 11/24（二）13:30 台北海大 vs. 國北教大 11/27（五）8:30 成功大學 vs. 台北海大 📍地點：高雄頂庄 請為台北海",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jNENjSy1ES1R4X1RXbU9EbjRlcE1ibTk2TjVOVGJqY2JScjQ4dFRmcExPUkV4VEhWd3ZPRF9DdU1yZXRiNmJfOFg1QkZ5aEN6UTdXUGJB?oc=5",
+      "source": "Instagram",
+      "publisher": "Instagram",
+      "publish_time": "2026-11-18T16:00:00+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467430+08:00",
+      "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
     },
@@ -2256,17 +2338,6 @@
       "publisher": "Instagram",
       "publish_time": "2026-11-18T16:00:00+08:00",
       "discovered_at": "2026-12-02T19:24:36.214486+08:00",
-      "keyword": "國北教大",
-      "task": "instagram",
-      "discovery": "google_news"
-    },
-    {
-      "title": "115大專盃預賽倒數4天！ 今天又是小朱來倒數💃～ 台北海大 公開二級C組 即將在11/22（日）迎來第一場對戰 未來賽程： 11/22（日）8:30 台北海大 vs.南應科大 11/24（二）13:30 台北海大 vs. 國北教大 11/27（五）8:30 成功大學 vs. 台北海大 📍地點：高雄頂庄 請為台北海",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jNENjSy1ES1R4X1RXbU9EbjRlcE1ibTk2TjVOVGJqY2JScjQ4dFRmcExPUkV4VEhWd3ZPRF9DdU1yZXRiNmJfOFg1QkZ5aEN6UTdXUGJB?oc=5",
-      "source": "Instagram",
-      "publisher": "Instagram",
-      "publish_time": "2026-11-18T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214777+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2299,7 +2370,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-18T12:43:44+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214749+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467412+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2310,7 +2381,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-18T11:53:55+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589927+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637107+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -2351,7 +2422,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T23:17:59+08:00",
-      "discovered_at": "2026-12-02T08:29:38.071705+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514228+08:00",
       "keyword": "NTUE",
       "task": "instagram",
       "discovery": "google_news"
@@ -2362,7 +2433,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T23:17:25+08:00",
-      "discovered_at": "2026-12-02T19:24:37.157075+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514100+08:00",
       "keyword": "NTUE",
       "task": "instagram",
       "discovery": "google_news"
@@ -2373,7 +2444,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T22:57:20+08:00",
-      "discovered_at": "2026-12-01T01:29:10.377983+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637742+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -2399,7 +2470,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T17:52:43+08:00",
-      "discovered_at": "2026-12-02T08:29:38.071718+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514238+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -2447,7 +2518,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590159+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637354+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -2458,7 +2529,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590557+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637721+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -2469,7 +2540,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214325+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466985+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2480,7 +2551,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214469+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467119+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2491,7 +2562,18 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214632+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467261+08:00",
+      "keyword": "國北教大",
+      "task": "instagram",
+      "discovery": "google_news"
+    },
+    {
+      "title": "115大專盃預賽倒數5️⃣天！ 大一新生幫我們倒數🥳 未來賽程： 11/22（日）8:30 台北海大 vs.南應科大 11/24（二）13:30 台北海大 vs. 國北教大 11/27（五）8:30 成功大學 vs. 台北海大 📍地點：高雄頂庄 請為台北海大加油！❤️ *本表僅供參考 仍以大專體總官網為準 #台北",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGZjhSNnNnN2k3cDhmLVBhcEVrWlhnQzZJZXpCTlNrdFYxamhjSjdOLTBZUXdYUmxpSjQxZnN4c0lCY1BocTJCa3BybXc3ZjBCb1ZWa0p3?oc=5",
+      "source": "Instagram",
+      "publisher": "Instagram",
+      "publish_time": "2026-11-17T16:00:00+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467489+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2502,30 +2584,19 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T16:00:00+08:00",
-      "discovered_at": "2026-12-02T08:29:38.071731+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514248+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
     },
     {
       "title": "IN FLUX 流動中．持續變化—主視覺 𖦹IN FLUX 流動中．持續變化𖦹—期末校內展 日期↠2026/12/01 時間↠9:00-15:30 地點↠國北教大篤行樓1樓 #INFLUX流動中持續變化 #NTUEDTD#數位116級 #國立臺北教育大學數位科技設計學系 #期末校內展",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ud181bXJEeGZ5TWU4UGJwLUZwU0xDSHZzTlhhV29qM1JsdlRvV2pjbHViaGxIb0ZCTEdxTFpZOTRjbzYxNFUzR1VXOTNveFR0aUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GdDZyaFdUM1BoZDNkbVBNYUdXVnRDWWdMaS1NZzZmbFJxenVJam1hVFhmcm1tMWxOd18zLXpWdURQMTRwU2paNzJadm56WXIwUGZjRS1rWkpzQQ?oc=5",
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-17T16:00:00+08:00",
-      "discovered_at": "2026-12-01T11:18:35.373312+08:00",
+      "discovered_at": "2026-12-03T01:54:26.514317+08:00",
       "keyword": "國立臺北教育大學",
-      "task": "instagram",
-      "discovery": "google_news"
-    },
-    {
-      "title": "115大專盃預賽倒數5️⃣天！ 大一新生幫我們倒數🥳 未來賽程： 11/22（日）8:30 台北海大 vs.南應科大 11/24（二）13:30 台北海大 vs. 國北教大 11/27（五）8:30 成功大學 vs. 台北海大 📍地點：高雄頂庄 請為台北海大加油！❤️ *本表僅供參考 仍以大專體總官網為準 #台北",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGZjhSNnNnN2k3cDhmLVBhcEVrWlhnQzZJZXpCTlNrdFYxamhjSjdOLTBZUXdYUmxpSjQxZnN4c0lCY1BocTJCa3BybXc3ZjBCb1ZWa0p3?oc=5",
-      "source": "Instagram",
-      "publisher": "Instagram",
-      "publish_time": "2026-11-17T13:14:35+08:00",
-      "discovered_at": "2026-11-28T22:35:41.080617+08:00",
-      "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
     },
@@ -2628,7 +2699,7 @@
       "source": "國立教育廣播電台",
       "publisher": "國立教育廣播電台",
       "publish_time": "2026-11-16T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:31.103817+08:00",
+      "discovered_at": "2026-12-03T01:54:18.355851+08:00",
       "keyword": "國立臺北教育大學",
       "task": "google_news",
       "discovery": "google_news"
@@ -2639,7 +2710,7 @@
       "source": "Dcard",
       "publisher": "Dcard",
       "publish_time": "2026-11-16T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:32.355289+08:00",
+      "discovered_at": "2026-12-03T01:54:19.926823+08:00",
       "keyword": "國北教大",
       "task": "dcard",
       "discovery": "google_news"
@@ -2650,7 +2721,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-16T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589787+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636964+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2859,7 +2930,7 @@
       "source": "勁報",
       "publisher": "勁報",
       "publish_time": "2026-11-14T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:31.103819+08:00",
+      "discovered_at": "2026-12-03T01:54:18.355854+08:00",
       "keyword": "國立臺北教育大學",
       "task": "google_news",
       "discovery": "google_news"
@@ -2870,7 +2941,7 @@
       "source": "UDN",
       "publisher": "UDN",
       "publish_time": "2026-11-14T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:31.103824+08:00",
+      "discovered_at": "2026-12-03T01:54:18.355858+08:00",
       "keyword": "國立臺北教育大學",
       "task": "google_news",
       "discovery": "google_news"
@@ -2881,7 +2952,7 @@
       "source": "報新聞 Mega News",
       "publisher": "報新聞 Mega News",
       "publish_time": "2026-11-14T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:31.442344+08:00",
+      "discovered_at": "2026-12-03T01:54:18.716073+08:00",
       "keyword": "國北教大",
       "task": "google_news",
       "discovery": "google_news"
@@ -2892,7 +2963,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-14T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590102+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637258+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -2903,7 +2974,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-14T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590435+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637630+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -3038,7 +3109,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-14T12:56:54+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590314+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637499+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -3079,6 +3150,21 @@
       "date_verified": true,
       "date_source": "threads_datetime",
       "discovered_at": "2026-11-17T06:38:52.388120+08:00",
+      "keyword": "國北教大",
+      "task": "threads",
+      "discovery": "threads_default",
+      "title_generated_from_body": true
+    },
+    {
+      "title": "怎麼每個來北教大面試的都像是文藝美少女，只有我一個哥布林嗎",
+      "snippet": "怎麼每個來北教大面試的都像是文藝美少女，只有我一個哥布林嗎。",
+      "url": "https://www.threads.com/@loveye__1073/post/DftDnh4EzF-",
+      "source": "Threads",
+      "publisher": "loveye__1073",
+      "publish_time": "2026-11-14T09:45:21+08:00",
+      "date_verified": true,
+      "date_source": "threads_datetime",
+      "discovered_at": "2026-12-03T01:57:26.073497+08:00",
       "keyword": "國北教大",
       "task": "threads",
       "discovery": "threads_default",
@@ -3131,7 +3217,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-13T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590353+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637552+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -3142,7 +3228,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-13T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590451+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637647+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -3294,6 +3380,36 @@
       "title_generated_from_body": true
     },
     {
+      "title": "meta.ai 請列出台灣前10名的大學排名 72 14 1 6 linshunlong67 從2028年起，高雄市的大學有：高雄中山大學、高雄師範大學、高雄科技大學、高雄醫學…",
+      "snippet": "meta.ai 請列出台灣前10名的大學排名 72 14 1 6 linshunlong67 從2028年起，高雄市的大學有：高雄中山大學、高雄師範大學、高雄科技大學、高雄醫學大學、高雄餐飲大學. 目前台北地區的大學有：台北大學、台北教育大學、台北醫學大學、台北科技大學、台北藝術大學、台北體育大學. 目前校名有台灣的大學：台灣大學、台灣科技大學、台灣師範大學、台灣海洋大學、台灣體育大學、台灣藝術大學.",
+      "url": "https://www.threads.com/@990823w/post/Dfn_Lr8GkWJ",
+      "source": "Threads",
+      "publisher": "990823w",
+      "publish_time": "2026-11-12T10:30:23+08:00",
+      "date_verified": true,
+      "date_source": "threads_datetime",
+      "discovered_at": "2026-12-03T01:57:02.775791+08:00",
+      "keyword": "國北教大",
+      "task": "threads",
+      "discovery": "threads_default",
+      "title_generated_from_body": true
+    },
+    {
+      "title": "990823w meta.ai 請列出台灣前10名的大學排名 72 14 1 6 linshunlong67 從2028年起，高雄市的大學有：高雄中山大學、高雄師範大學、高雄科…",
+      "snippet": "990823w meta.ai 請列出台灣前10名的大學排名 72 14 1 6 linshunlong67 從2028年起，高雄市的大學有：高雄中山大學、高雄師範大學、高雄科技大學、高雄醫學大學、高雄餐飲大學. 目前台北地區的大學有：台北大學、台北教育大學、台北醫學大學、台北科技大學、台北藝術大學、台北體育大學. 目前校名有台灣的大學：台灣大學、台灣科技大學、台灣師範大學、台灣海洋大學、台灣體育大學、台灣藝術大學.",
+      "url": "https://www.threads.com/@linshunlong67/post/DfoU6xNoJPl",
+      "source": "Threads",
+      "publisher": "linshunlong67",
+      "publish_time": "2026-11-12T10:30:23+08:00",
+      "date_verified": true,
+      "date_source": "threads_datetime",
+      "discovered_at": "2026-12-03T01:57:03.359081+08:00",
+      "keyword": "國北教大",
+      "task": "threads",
+      "discovery": "threads_default",
+      "title_generated_from_body": true
+    },
+    {
       "title": "國北教大 這是個參加率非常高的運動會開幕儀式（絕對不是被逼的），然後表演啥的都看不到，校長跑去立法院質詢，然後沒有嘉賓來，聽副校長講幹話，愛死國北教了❤️ Red Sun In…",
       "snippet": "國北教大 這是個參加率非常高的運動會開幕儀式（絕對不是被逼的），然後表演啥的都看不到，校長跑去立法院質詢，然後沒有嘉賓來，聽副校長講幹話，愛死國北教了❤️ Red Sun In The Sky · Gippeul",
       "url": "https://www.threads.com/@8787noodles/post/Dfm26GtE7ik",
@@ -3419,7 +3535,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-11T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589973+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637147+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -3430,7 +3546,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-11T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214170+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466840+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -3456,7 +3572,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-11T15:33:20+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589901+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637080+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -3677,7 +3793,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-10T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589988+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637163+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -3688,7 +3804,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-10T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590269+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637469+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -3699,7 +3815,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-10T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214463+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467112+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -3895,7 +4011,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-08T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214528+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467162+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -3988,7 +4104,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-07T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214496+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467129+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -4096,7 +4212,7 @@
       "source": "Yahoo新聞",
       "publisher": "Yahoo新聞",
       "publish_time": "2026-11-06T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:31.103812+08:00",
+      "discovered_at": "2026-12-03T01:54:18.355847+08:00",
       "keyword": "國立臺北教育大學",
       "task": "google_news",
       "discovery": "google_news"
@@ -4107,7 +4223,7 @@
       "source": "上報Up Media",
       "publisher": "上報Up Media",
       "publish_time": "2026-11-06T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:31.442342+08:00",
+      "discovered_at": "2026-12-03T01:54:18.716070+08:00",
       "keyword": "國北教大",
       "task": "google_news",
       "discovery": "google_news"
@@ -4118,7 +4234,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-06T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590503+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637686+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -4278,7 +4394,7 @@
       "source": "Dcard",
       "publisher": "Dcard",
       "publish_time": "2026-11-05T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:32.355213+08:00",
+      "discovered_at": "2026-12-03T01:54:19.926753+08:00",
       "keyword": "國北教大",
       "task": "dcard",
       "discovery": "google_news"
@@ -4289,7 +4405,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-05T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589830+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637008+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -4300,7 +4416,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-05T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589847+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637025+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -4311,7 +4427,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-05T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590248+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637433+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -4387,7 +4503,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-04T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589862+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637040+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -4398,7 +4514,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-04T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589872+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637050+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -4409,7 +4525,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-04T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214300+08:00",
+      "discovered_at": "2026-12-03T01:54:25.466960+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -4420,7 +4536,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-04T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.607382+08:00",
+      "discovered_at": "2026-12-03T01:54:25.974524+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -4542,7 +4658,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-02T20:00:27+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590520+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467380+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -4553,7 +4669,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-02T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589819+08:00",
+      "discovered_at": "2026-12-03T01:54:24.636997+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -4564,7 +4680,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-02T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590284+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637461+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -4575,7 +4691,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-02T16:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214803+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467456+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -4735,7 +4851,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-11-01T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590389+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637589+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -4965,7 +5081,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-30T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590049+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637225+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -5132,7 +5248,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-29T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589957+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637138+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -5143,7 +5259,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-29T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:37.510661+08:00",
+      "discovered_at": "2026-12-03T01:54:27.022134+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -5318,7 +5434,7 @@
       "source": "Dcard",
       "publisher": "Dcard",
       "publish_time": "2026-10-28T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:32.355264+08:00",
+      "discovered_at": "2026-12-03T01:54:19.926801+08:00",
       "keyword": "國北教大",
       "task": "dcard",
       "discovery": "google_news"
@@ -5329,7 +5445,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-28T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589944+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637124+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -5340,7 +5456,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-28T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590010+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637185+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -5425,7 +5541,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-28T10:50:57+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590443+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637638+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -5520,7 +5636,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-27T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214359+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637762+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -5601,7 +5717,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-26T16:09:19+08:00",
-      "discovered_at": "2026-12-02T19:24:36.214429+08:00",
+      "discovered_at": "2026-12-03T01:54:25.467085+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -5634,7 +5750,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-25T15:00:00+08:00",
-      "discovered_at": "2026-11-26T06:01:54.477836+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637776+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -5708,7 +5824,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-24T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590133+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637289+08:00",
       "keyword": "國北教大",
       "task": "instagram",
       "discovery": "google_news"
@@ -5861,7 +5977,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-21T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589919+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637098+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -5872,7 +5988,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-21T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590368+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637567+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -6103,7 +6219,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-20T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590176+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637365+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -6114,7 +6230,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-20T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590341+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637533+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -6125,7 +6241,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-20T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590530+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637703+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -6214,7 +6330,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-19T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.589936+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637117+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -6225,7 +6341,7 @@
       "source": "Instagram",
       "publisher": "Instagram",
       "publish_time": "2026-10-19T15:00:00+08:00",
-      "discovered_at": "2026-12-02T19:24:35.590293+08:00",
+      "discovered_at": "2026-12-03T01:54:24.637478+08:00",
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
@@ -6240,36 +6356,6 @@
       "keyword": "國立臺北教育大學",
       "task": "instagram",
       "discovery": "google_news"
-    },
-    {
-      "title": "翻譯 1 rhino.40265468 家人希望是國立的 我自己目前把目標放在中教大跟北教大",
-      "snippet": "正在回覆@rhino.40265468 你想考哪裡的音樂系？ 翻譯 1 rhino.40265468 家人希望是國立的 我自己目前把目標放在中教大跟北教大",
-      "url": "https://www.threads.com/@wbba__beyblade/post/Deo7QJnEn6s",
-      "source": "Threads",
-      "publisher": "wbba__beyblade",
-      "publish_time": "2026-10-18T22:43:54+08:00",
-      "date_verified": true,
-      "date_source": "threads_datetime",
-      "discovered_at": "2026-10-18T22:55:27.983912+08:00",
-      "keyword": "國北教大",
-      "task": "threads",
-      "discovery": "threads_default",
-      "title_generated_from_body": true
-    },
-    {
-      "title": "國北教能不能規定沒事不要去敲其他寢室的門啊我一直被嚇到^^",
-      "snippet": "國北教能不能規定沒事不要去敲其他寢室的門啊我一直被嚇到^^",
-      "url": "https://www.threads.com/@xicc_daily/post/Deo3NMomX0_",
-      "source": "Threads",
-      "publisher": "xicc_daily",
-      "publish_time": "2026-10-18T22:08:32+08:00",
-      "date_verified": true,
-      "date_source": "threads_datetime",
-      "discovered_at": "2026-10-18T22:55:30.287089+08:00",
-      "keyword": "國北教大",
-      "task": "threads",
-      "discovery": "threads_default",
-      "title_generated_from_body": true
     },
     {
       "title": "🌱 看見情緒，理解彼此，讓班級經營更有溫度！ 班級經營不只是處理問題，更是學習理解學生、陪伴學生成長的過程。 本校「SEL導師班級輔導方案師資認證工作坊」於 10 月 8 日及 10 月 16 日持續展開，邀請國立臺北教育大學陳柏霖教授及林偉文教授帶領導師深入認識",
@@ -8797,12 +8883,12 @@
       "task": "google_news",
       "source": "新聞媒體",
       "status": "healthy",
-      "count": 16,
+      "count": 17,
       "error": null,
       "keyword_counts": {
         "國立臺北教育大學": 8,
-        "國北教大": 12,
-        "北教大": 8,
+        "國北教大": 13,
+        "北教大": 9,
         "NTUE": 0,
         "National Taipei University of Education": 0
       }
@@ -8833,10 +8919,10 @@
       "task": "instagram",
       "source": "Instagram",
       "status": "healthy",
-      "count": 121,
+      "count": 117,
       "error": null,
       "engine_counts": {
-        "google_news": 121,
+        "google_news": 117,
         "bing_web": 0
       }
     },
@@ -8844,7 +8930,7 @@
       "task": "threads",
       "source": "Threads",
       "status": "healthy",
-      "count": 211,
+      "count": 215,
       "error": null,
       "engine_counts": {
         "threads_direct": 0,
@@ -8854,10 +8940,10 @@
         "bing": 0,
         "yahoo": 0,
         "mojeek": 0,
-        "threads_default": 4,
+        "threads_default": 10,
         "threads_recent": 1
       },
-      "deep_search_last_run": "2026-12-02T19:27:08.612458+08:00",
+      "deep_search_last_run": "2026-12-03T01:57:40.033821+08:00",
       "deep_search_terms": [
         "國北教大",
         "北教大",
@@ -8876,8 +8962,8 @@
     }
   ],
   "summary": {
-    "total": 724,
-    "fresh_this_run": 141,
+    "total": 729,
+    "fresh_this_run": 138,
     "healthy_tasks": 5,
     "failed_tasks": 0,
     "news_publishers": 49,
